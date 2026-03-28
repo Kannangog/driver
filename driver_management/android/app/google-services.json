@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311127316028",
+    "project_id": "driver-50098",
+    "storage_bucket": "driver-50098.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311127316028:android:7a2ad006292134684cd539",
+        "android_client_info": {
+          "package_name": "Com.driver.mg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9WKSEj3TGbAdjmgdVQPMbtsgkRwzsQOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
